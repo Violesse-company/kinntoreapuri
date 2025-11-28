@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workout App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>筋トレ記録アプリ</h1>
+
+    <!-- 種目選択 -->
+    <div class="form-group">
+      <label>種目</label>
+      <select id="exercise-select">
+        <option value="ベンチプレス">ベンチプレス</option>
+        <option value="スクワット">スクワット</option>
+        <option value="デッドリフト">デッドリフト</option>
+        <option value="ケーブルマシン">ケーブルマシン</option>
+        <option value="ダンベル">ダンベル</option>
+      </select>
+    </div>
+
+<!-- 鍛える部位選択（ダイヤル式） -->
+<div class="form-group" id="muscles-container">
+  <label>鍛えた部位</label>
+  <select id="muscles-select"></select>
+</div>
+
+
+
+    <!-- 入力フォーム -->
+    <div class="form-group"><label>重量(kg)</label><input id="weight-input" type="number" /></div>
+    <div class="form-group"><label>回数</label><input id="reps-input" type="number" /></div>
+    <div class="form-group"><label>セット数</label><input id="sets-input" type="number" /></div>
+
+    <button id="save-btn">保存</button>
+
+    <h2>今週の履歴</h2>
+    <div id="history-list"></div>
+  </div>
+
+<!-- Firebase 必須スクリプト -->
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+<!-- あなたの app.js -->
+<script src="app.js"></script>
+</body>
+</html>
