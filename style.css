@@ -1,0 +1,79 @@
+/* 全体 */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #111;
+    color: #fff;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+    background: #222;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+/* フォーム部分 */
+.form-section {
+    padding: 20px;
+    background: #1a1a1a;
+    margin: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.form-section label {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.form-section input,
+.form-section select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+    margin-top: 4px;
+    background: #333;
+    color: #fff;
+}
+
+#save-btn {
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    background: #0a84ff;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#save-btn:hover {
+    background: #006fe0;
+}
+
+/* 履歴部分 */
+.history-section {
+    padding: 20px;
+    margin: 20px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+#history-list {
+    margin-top: 15px;
+}
+
+.history-item {
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #222;
+    border-radius: 8px;
+    border-left: 4px solid #0a84ff;
+}
